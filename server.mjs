@@ -9,7 +9,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url))
 const PROJECT = process.env.FOX_PROJECT
   ? path.resolve(process.env.FOX_PROJECT)
   : path.resolve(ROOT, '..', 'fox-public-gitlab')
-const PORT = Number(process.env.PORT) || 8770
+const PORT = Number(process.env.PORT) || 47821
 const HOST = '127.0.0.1'
 const MOSAIC_FILE = path.join(PROJECT, 'data', 'mosaic.json')
 const BACKUP_FILE = path.join(PROJECT, 'data', 'mosaic.backup.json')
@@ -189,7 +189,7 @@ server.listen(PORT, HOST, () => {
 
 server.on('error', (error) => {
   if (error.code === 'EADDRINUSE') {
-    console.error(`端口 ${PORT} 已被占用。可以运行：set PORT=8771 && node server.mjs`)
+    console.error(`端口 ${PORT} 已被占用。可以运行：set PORT=47822 && node server.mjs`)
   } else {
     console.error(error)
   }

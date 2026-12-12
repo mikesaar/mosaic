@@ -16,10 +16,10 @@ C:\telegram\fox-public-gitlab\data\mosaic.json
 node server.mjs
 ```
 
-浏览器会自动打开 <http://127.0.0.1:8770/>。如果 8770 被占用：
+浏览器会自动打开 <http://127.0.0.1:47821/>。如果 47821 被占用：
 
 ```powershell
-$env:PORT=8771; node server.mjs
+$env:PORT=47822; node server.mjs
 ```
 
 项目默认读取 `..\fox-public-gitlab`；如果目录不同：
